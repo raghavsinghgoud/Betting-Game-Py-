@@ -78,6 +78,7 @@ def Question(str_val1, str_val2,str_val3,str_val4,str_val5):
     Time(1)
 
 def Result(str_val1, str_val2,str_val3):
+    Time(1)
     width = 60
     print('+'+'-'*width +'+')
     print('|'+' '*width+'|')
@@ -110,6 +111,5 @@ Question("What will be the result of next ball?",'(1) "Wicket"','(2) "Six or Fou
 
 print('Your answers are: '+str(Answers)) #Your answers
 print('The correct answers are: '+str(answers)) # answer-key
-Time(1)
 
 Result(f"Your score is: {score}","Thanks for playing!😀","See you again!!!")
