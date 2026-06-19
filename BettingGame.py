@@ -15,6 +15,7 @@ def Designing(str_val):
     print(f'| \033[1m{str_val.center(width-2):<{width-2}}\033[0m|')
     print('|'+' '*width+'|')
     print('+'+'-'*width +'+')
+    Time(1)
 
 def Notice(str_val1, str_val2,str_val3,str_val4,str_val5,str_val6,str_val7):
     width = 110
@@ -29,6 +30,7 @@ def Notice(str_val1, str_val2,str_val3,str_val4,str_val5,str_val6,str_val7):
     print(f'| {str_val7.center(width-2):<{width-2}}|')
     print('|'+' '*width+'|')
     print('+'+'-'*width +'+')
+    Time(2.5)
 
 def Question(str_val1, str_val2,str_val3,str_val4,str_val5):
     global score
@@ -73,6 +75,7 @@ def Question(str_val1, str_val2,str_val3,str_val4,str_val5):
         print("Correct answer is: "+str(answers[i]))
         print('+'+'-'*width +'+')
         Time(1)
+    Time(1)
 
 def Result(str_val1, str_val2,str_val3):
     width = 60
@@ -85,10 +88,8 @@ def Result(str_val1, str_val2,str_val3):
     print('+'+'-'*width +'+')
 
 Designing("WELCOME TO THE BETTING GAME!🏏")
-Time(1)
 
 Notice("HERE ARE THE RULES OF OUR GAME!","1. Once the game is started you will recieve a question.","2. Guess the result of next balls being played in cricket following all cricket rules.",'3. You must answer the question by choosing one option from given four.','4. If your answer is correct you will gain 2 point, else you will loss 1 point.','5. You will recieve the result at the end of an over(6 balls).','GOOD LUCK!😀')
-Time(2.5)
 
 while True:
     choice = input("Type 'y' to play or 'n' to exit: ")
@@ -106,7 +107,6 @@ while True:
 Time(1)
 
 Question("What will be the result of next ball?",'(1) "Wicket"','(2) "Six or Four"','(3) "One/Two/Three"','(4) "Dot ball"')
-Time(1)
 
 print('Your answers are: '+str(Answers)) #Your answers
 print('The correct answers are: '+str(answers)) # answer-key
